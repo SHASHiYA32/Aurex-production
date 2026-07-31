@@ -139,7 +139,7 @@ export default function App() {
     // Trigger animated micro notification
     setCartAlert({
       show: true,
-      text: `Added "${product.name}" to your workspace package.`,
+      text: `Added "${product.name}" to your beauty care cart.`,
     });
 
     // Auto-open sliding cart drawer for premium responsive feedback loop!
@@ -176,7 +176,9 @@ export default function App() {
     setUserProfile((prev) => ({
       ...prev,
       points: prev.points + pointsAwarded,
-      tier: prev.points + pointsAwarded > 15000 ? "Elite Black" : prev.tier,
+      tier: (prev.points + pointsAwarded > 15000
+        ? "Gold Lotus"
+        : prev.tier) as UserProfile["tier"],
     }));
 
     // Auto-route to tracking page to instantly check status
@@ -196,7 +198,7 @@ export default function App() {
     setView("login");
     setCartAlert({
       show: true,
-      text: "Secure identity de-authorized from active node.",
+      text: "You have been logged out successfully.",
     });
     setTimeout(() => {
       setCartAlert({ show: false, text: "" });
@@ -214,7 +216,7 @@ export default function App() {
     setView("profile");
     setCartAlert({
       show: true,
-      text: `Welcome back, Operator ${name}. Quantum secure link established.`,
+      text: `Welcome back, ${name}. Your herbal beauty journey continues.`,
     });
     setTimeout(() => {
       setCartAlert({ show: false, text: "" });
@@ -234,12 +236,12 @@ export default function App() {
         year: "numeric",
       }),
       phone: "+1 (555) 012-3456",
-      address: "Quantum Sector 4, Grid Node 02",
+      address: "123 Herbal Lane, Wellness Grove, CA",
     });
     setView("profile");
     setCartAlert({
       show: true,
-      text: `Sovereign Identity Registered. +500 points credited!`,
+      text: `Welcome to Aurex! +500 reward points credited!`,
     });
     setTimeout(() => {
       setCartAlert({ show: false, text: "" });
@@ -286,7 +288,7 @@ export default function App() {
               <ShoppingBag className="h-5 w-5 animate-bounce" />
             </div>
             <div className="text-left font-sans text-xs">
-              <span className="font-bold text-white block">Matrix Updated</span>
+              <span className="font-bold text-white block">Cart Updated</span>
               <span className="text-gray-400">{cartAlert.text}</span>
             </div>
           </motion.div>
@@ -324,14 +326,14 @@ export default function App() {
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 text-left">
                   <div className="space-y-1">
                     <span className="font-mono text-xs text-brand-purple font-semibold uppercase tracking-wider">
-                      CREATIONS
+                      HERBAL CARE
                     </span>
                     <h2 className="font-display text-3xl font-extrabold text-white">
-                      Curated Sovereignty
+                      Handcrafted Essentials
                     </h2>
                     <p className="text-sm text-gray-400">
-                      Our signature designs in premium thocks, acoustics, and
-                      posture layouts.
+                      Our signature organic formulations, herbal oils, and
+                      rejuvenating skin remedies.
                     </p>
                   </div>
                   <motion.button
@@ -339,7 +341,7 @@ export default function App() {
                     onClick={() => setView("products")}
                     className="flex items-center space-x-1 text-sm font-semibold text-brand-purple hover:text-brand-cyan transition duration-150 self-start sm:self-auto"
                   >
-                    <span>View Blueprint Inventory</span>
+                    <span>View All Products</span>
                     <ArrowRight className="h-4 w-4" />
                   </motion.button>
                 </div>
@@ -362,15 +364,15 @@ export default function App() {
                   <div className="absolute -bottom-16 -left-16 h-48 w-48 rounded-full bg-brand-cyan/5 blur-3xl pointer-events-none" />
                   <div className="space-y-3 relative">
                     <span className="font-mono text-xs text-brand-cyan font-bold uppercase tracking-wider">
-                      COGNITIVE COMPLIANCE
+                      AYURVEDIC CONSULTATION
                     </span>
                     <h3 className="font-display text-2xl font-extrabold text-white">
-                      Need a customized acoustic map?
+                      Need a custom skincare routine?
                     </h3>
                     <p className="text-sm text-gray-400 max-w-xl font-sans">
-                      Our artisans specialize in hand-tuning key stabilizers
-                      with custom dampening lubricants and copper weight
-                      balances. Reach out to our engineers.
+                      Our Ayurvedic specialists craft custom organic
+                      formulations tailored to your unique skin type and natural
+                      wellness goals. Reach out to our experts.
                     </p>
                   </div>
                   <motion.button
@@ -379,7 +381,7 @@ export default function App() {
                     onClick={() => setView("contact")}
                     className="rounded-xl bg-gradient-to-r from-brand-purple to-brand-cyan px-6 py-3.5 text-sm font-semibold text-white shadow shadow-brand-purple/20 relative"
                   >
-                    Inquire Blueprint commission
+                    Request Herbal Consultation
                   </motion.button>
                 </div>
               </section>

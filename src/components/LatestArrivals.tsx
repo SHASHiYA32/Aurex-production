@@ -11,7 +11,7 @@ interface LatestArrivalsProps {
   key?: string;
 }
 
-type CategoryType = 'All' | 'Keyboards' | 'Audio' | 'Workspace' | 'Lighting' | 'Accessories';
+type CategoryType = 'All' | 'Skincare' | 'Cleansers' | 'Hair Care' | 'Body Care' | 'Lip Care';
 type SortOption = 'featured' | 'price-low' | 'price-high' | 'rating';
 
 export default function LatestArrivals({ onSelectProduct, onAddToCart }: LatestArrivalsProps) {
@@ -20,7 +20,7 @@ export default function LatestArrivals({ onSelectProduct, onAddToCart }: LatestA
   const [activeSort, setActiveSort] = useState<SortOption>('featured');
   const [sortDropdownOpen, setSortDropdownOpen] = useState(false);
 
-  const categories: CategoryType[] = ['All', 'Keyboards', 'Audio', 'Workspace', 'Lighting', 'Accessories'];
+  const categories: CategoryType[] = ['All', 'Skincare', 'Cleansers', 'Hair Care', 'Body Care', 'Lip Care'];
 
   const sortOptionsList = [
     { value: 'featured', label: 'Curated Excellence' },
@@ -79,7 +79,7 @@ export default function LatestArrivals({ onSelectProduct, onAddToCart }: LatestA
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search devshop blueprint inventory..."
+            placeholder="Search herbal inventory and formulations..."
             className="w-full rounded-2xl bg-black/40 border border-white/5 py-3 pl-11 pr-4 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-purple focus:ring-1 focus:ring-brand-purple/20 transition-all font-sans"
           />
           {searchQuery && (
@@ -180,7 +180,7 @@ export default function LatestArrivals({ onSelectProduct, onAddToCart }: LatestA
           >
             <Sparkles className="h-10 w-10 text-gray-600 animate-spin" />
             <div>
-              <p className="text-white font-bold text-lg">No equipment found matching criteria</p>
+              <p className="text-white font-bold text-lg">No botanical products found matching criteria</p>
               <p className="text-gray-400 text-sm mt-1">Refine your queries or adjust selected filter matrices.</p>
             </div>
             <button

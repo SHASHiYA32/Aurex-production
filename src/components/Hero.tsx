@@ -29,7 +29,7 @@ export default function Hero({ setView }: HeroProps) {
               className="inline-flex items-center space-x-2 rounded-full bg-brand-purple/10 border border-brand-purple/20 px-3 py-1 text-xs font-semibold text-brand-purple"
             >
               <Sparkles className="h-3.5 w-3.5 animate-pulse" />
-              <span className="font-mono tracking-wider uppercase text-[10px] sm:text-xs">The Ultimate Workspace Ascendancy</span>
+              <span className="font-mono tracking-wider uppercase text-[10px] sm:text-xs">Pure Ayurvedic Radiance</span>
             </motion.div>
 
             {/* Main Premium Typography Heading */}
@@ -39,9 +39,9 @@ export default function Hero({ setView }: HeroProps) {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl text-white"
             >
-              Precision tools for <br className="hidden sm:inline" />
+              Natural skincare for <br className="hidden sm:inline" />
               <span className="bg-gradient-to-r from-brand-purple via-brand-pink to-brand-cyan bg-clip-text text-transparent">
-                visionary developers
+                timeless herbal beauty
               </span>
             </motion.h1>
 
@@ -52,7 +52,7 @@ export default function Hero({ setView }: HeroProps) {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="max-w-xl text-base sm:text-lg text-gray-400 leading-relaxed font-sans"
             >
-              Engineered beyond industry specs. Elevate your cognitive flow state with hand-curated mechanical keyboards, bespoke planar acoustics, and ambient sensory light columns.
+              Formulated with ancient herbal recipes. Nourish your skin and restore your inner balance with handcrafted botanical oils, organic facial cleansers, and reviving herbal elixirs.
             </motion.p>
 
             {/* Call To Actions */}
@@ -68,7 +68,7 @@ export default function Hero({ setView }: HeroProps) {
                 onClick={() => setView('products')}
                 className="flex items-center space-x-2 rounded-xl bg-gradient-to-r from-brand-purple to-brand-cyan px-6 py-3.5 text-sm font-semibold text-white transition-all shadow-lg shadow-brand-purple/20"
               >
-                <span>Explore Creations</span>
+                <span>Explore Collection</span>
                 <ArrowRight className="h-4 w-4" />
               </motion.button>
 
@@ -78,7 +78,7 @@ export default function Hero({ setView }: HeroProps) {
                 onClick={() => setView('about')}
                 className="flex items-center space-x-2 rounded-xl bg-white/5 border border-white/10 hover:border-white/20 px-6 py-3.5 text-sm font-semibold text-gray-300 hover:text-white transition-all"
               >
-                <span>Our Story</span>
+                <span>Our Heritage</span>
               </motion.button>
             </motion.div>
 
@@ -90,16 +90,16 @@ export default function Hero({ setView }: HeroProps) {
               className="grid grid-cols-3 gap-4 pt-8 border-t border-white/5"
             >
               <div>
-                <span className="font-display text-2xl sm:text-3xl font-bold text-white block">42g</span>
-                <span className="text-[11px] sm:text-xs text-gray-500 font-mono">LIGHTEST MOUSE</span>
+                <span className="font-display text-2xl sm:text-3xl font-bold text-white block">100%</span>
+                <span className="text-[11px] sm:text-xs text-gray-500 font-mono">ORGANIC HERBS</span>
               </div>
               <div>
-                <span className="font-display text-2xl sm:text-3xl font-bold text-brand-purple block">99.4%</span>
-                <span className="text-[11px] sm:text-xs text-gray-500 font-mono">POSITIVE RATING</span>
+                <span className="font-display text-2xl sm:text-3xl font-bold text-brand-purple block">99.8%</span>
+                <span className="text-[11px] sm:text-xs text-gray-500 font-mono">HERBAL PURITY</span>
               </div>
               <div>
-                <span className="font-display text-2xl sm:text-3xl font-bold text-brand-cyan block">3-Yr</span>
-                <span className="text-[11px] sm:text-xs text-gray-500 font-mono">WARRANTY INCL.</span>
+                <span className="font-display text-2xl sm:text-3xl font-bold text-brand-cyan block">100%</span>
+                <span className="text-[11px] sm:text-xs text-gray-500 font-mono">CHEMICAL FREE</span>
               </div>
             </motion.div>
 
@@ -123,8 +123,8 @@ export default function Hero({ setView }: HeroProps) {
               <div className="relative overflow-hidden rounded-3xl glass-panel p-3 sm:p-4 shadow-2xl">
                 <div className="relative overflow-hidden rounded-2xl bg-slate-950 aspect-[4/3] group">
                   <motion.img 
-                    src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=1000&auto=format&fit=crop"
-                    alt="AeroShift Pro Mechanical Keyboard"
+                    src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=1000&auto=format&fit=crop"
+                    alt="Aurex Production Ayurvedic Essence"
                     className="h-full w-full object-cover object-center opacity-85 transition-transform duration-700 group-hover:scale-105"
                     animate={{
                       y: [0, -5, 0]
@@ -138,12 +138,12 @@ export default function Hero({ setView }: HeroProps) {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
                   
                   {/* Floating Micro Glass Pill */}
-                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-black/60 backdrop-blur-md border border-white/10 px-4 py-3">
+                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-black/65 backdrop-blur-md border border-white/10 px-4 py-3">
                     <div className="text-left">
-                      <span className="text-[10px] font-mono text-brand-purple uppercase tracking-wider font-semibold">Featured Masterpiece</span>
-                      <h3 className="text-sm font-semibold text-white">AeroShift Pro v2</h3>
+                      <span className="text-[10px] font-mono text-brand-purple uppercase tracking-wider font-semibold">Signature Remedy</span>
+                      <h3 className="text-sm font-semibold text-white">Pure Rose Water Facial Toner</h3>
                     </div>
-                    <span className="font-mono text-sm font-bold text-brand-cyan">$349</span>
+                    <span className="font-mono text-sm font-bold text-brand-cyan">$49</span>
                   </div>
                 </div>
               </div>
@@ -158,8 +158,8 @@ export default function Hero({ setView }: HeroProps) {
                   <Flame className="h-5 w-5 animate-pulse" />
                 </div>
                 <div className="text-left">
-                  <div className="text-[10px] font-mono text-gray-500">POPULARITY</div>
-                  <div className="text-xs font-bold text-white">Selling Fast</div>
+                  <div className="text-[10px] font-mono text-gray-500">DEMAND</div>
+                  <div className="text-xs font-bold text-white">Best Seller</div>
                 </div>
               </motion.div>
 
@@ -172,8 +172,8 @@ export default function Hero({ setView }: HeroProps) {
                   <Cpu className="h-5 w-5" />
                 </div>
                 <div className="text-left">
-                  <div className="text-[10px] font-mono text-gray-500">FIRMWARE</div>
-                  <div className="text-xs font-bold text-white">QMK / VIA Ready</div>
+                  <div className="text-[10px] font-mono text-gray-500">QUALITY</div>
+                  <div className="text-xs font-bold text-white">100% Natural</div>
                 </div>
               </motion.div>
             </motion.div>

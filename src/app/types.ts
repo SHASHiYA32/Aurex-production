@@ -18,7 +18,7 @@ export interface Product {
   tagline: string;
   price: number;
   originalPrice?: number;
-  category: 'Keyboards' | 'Audio' | 'Workspace' | 'Lighting' | 'Accessories';
+  category: 'Skincare' | 'Cleansers' | 'Hair Care' | 'Body Care' | 'Lip Care';
   rating: number;
   reviewCount: number;
   images: string[];
@@ -67,7 +67,7 @@ export interface UserProfile {
   name: string;
   email: string;
   avatar: string;
-  tier: 'Silver' | 'Gold' | 'Platinum' | 'Elite Black';
+  tier: string;
   points: number;
   joinedDate: string;
   phone: string;

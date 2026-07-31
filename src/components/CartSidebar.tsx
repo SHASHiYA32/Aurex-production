@@ -135,7 +135,7 @@ export default function CartSidebar({
                         onClick={onClose}
                         className="mt-4 text-sm font-semibold text-brand-purple hover:text-brand-cyan transition"
                       >
-                        Start adding tools →
+                        Start adding items →
                       </button>
                     </div>
                   ) : (
@@ -410,7 +410,7 @@ export default function CartSidebar({
                 <div className="space-y-2">
                   <h3 className="font-display text-2xl font-extrabold text-white">Payment Confirmed!</h3>
                   <p className="text-gray-400 text-sm leading-relaxed max-w-xs mx-auto">
-                    Your sovereign mechanical tools have entered priority fulfillment. 
+                    Your ordered items have entered priority fulfillment. 
                   </p>
                 </div>
 

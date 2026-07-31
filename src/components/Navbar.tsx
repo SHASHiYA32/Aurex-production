@@ -12,6 +12,8 @@ import {
   Moon,
   Laptop,
   LogOut,
+  CircleStar,
+  Leaf,
 } from "lucide-react";
 import { ViewType } from "../app/types";
 
@@ -50,7 +52,7 @@ export default function Navbar({
   const navItems: { label: string; view: ViewType }[] = [
     { label: "Shop", view: "landing" },
     { label: "Arrivals", view: "products" },
-    { label: "Tracking", view: "tracking" },
+    { label: "Orders", view: "tracking" },
     { label: "About", view: "about" },
     { label: "Policies", view: "policies" },
     { label: "Support", view: "contact" },
@@ -72,7 +74,7 @@ export default function Navbar({
 
   return (
     <>
-      <header className="sticky top-0 z-40 w-full glass-panel border-b border-white/10 px-4 py-3 sm:px-8">
+      <header className="sticky backdrop-blur-xl top-0 z-40 w-full glass-panel border-b border-white/10 px-4 py-3 sm:px-8">
         <div className="mx-auto flex max-w-7xl items-center justify-between">
           {/* Logo */}
           <motion.div
@@ -82,13 +84,13 @@ export default function Navbar({
             whileTap={{ scale: 0.98 }}
           >
             <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-brand-purple to-brand-cyan shadow-lg shadow-brand-purple/20">
-              <Terminal className="h-5 w-5 text-white" />
+              <Leaf className="h-5 w-5 text-white" />
               <div className="absolute -inset-0.5 rounded-xl bg-gradient-to-tr from-brand-purple to-brand-cyan opacity-40 blur-sm" />
             </div>
             <span className="font-display text-xl font-bold tracking-tight text-white">
-              dev
+              Aurex {" "}
               <span className="bg-gradient-to-r from-brand-purple to-brand-cyan bg-clip-text text-transparent">
-                shop
+                Production
               </span>
             </span>
           </motion.div>
@@ -125,7 +127,6 @@ export default function Navbar({
           </nav>
 
           {/* Right-Side Operations */}
-          {/* Right-Side Operations */}
           <div className="flex items-center space-x-2 sm:space-x-4">
             {/* Theme Selector Dropdown */}
             <div className="relative z-55">
@@ -157,7 +158,7 @@ export default function Navbar({
                       className="absolute right-0 mt-2 z-50 w-44 rounded-2xl border border-white/10 bg-slate-950/95 p-1.5 shadow-2xl backdrop-blur-md"
                     >
                       <div className="px-2.5 py-1.5 text-[9px] font-mono text-gray-500 uppercase tracking-wider border-b border-white/5 mb-1 text-left">
-                        AESTHETIC MATRIX
+                        Theme Selector
                       </div>
                       {themeOptions.map((opt) => {
                         const Icon = opt.icon;
@@ -191,20 +192,6 @@ export default function Navbar({
             {/* Render Auth-dependent items only after mount to prevent hydration mismatch */}
             {mounted && (
               <>
-                {/* Loyalty Tier Indicator */}
-                {isAuthenticated && (
-                  <motion.div
-                    onClick={() => handleNavClick("profile")}
-                    className="hidden lg:flex cursor-pointer items-center space-x-2 rounded-full bg-white/5 border border-white/10 px-3 py-1.5 hover:bg-white/10 hover:border-white/20 transition"
-                    whileHover={{ scale: 1.03 }}
-                  >
-                    <Radio className="h-3.5 w-3.5 text-brand-purple animate-pulse" />
-                    <span className="font-mono text-xs text-brand-purple font-semibold">
-                      {userPoints} pts
-                    </span>
-                  </motion.div>
-                )}
-
                 {/* Profile / Auth Button */}
                 {isAuthenticated ? (
                   <motion.button
@@ -277,7 +264,7 @@ export default function Navbar({
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-[61px] left-0 right-0 z-30 w-full glass-panel border-b border-white/10 p-4 md:hidden"
+            className="absolute fixed top-[61px] backdrop-blur-xl left-0 right-0 z-30 w-full glass-panel border-b border-white/10 p-4 md:hidden"
           >
             <div className="flex flex-col space-y-2">
               {navItems.map((item) => {
@@ -299,22 +286,6 @@ export default function Navbar({
                   </button>
                 );
               })}
-
-              {/* Mobile Points indicator */}
-              <div
-                onClick={() => handleNavClick("profile")}
-                className="flex items-center justify-between rounded-xl bg-white/5 px-4 py-3 cursor-pointer"
-              >
-                <div className="flex items-center space-x-2">
-                  <ShieldCheck className="h-5 w-5 text-brand-purple" />
-                  <span className="text-sm font-medium text-gray-300">
-                    Loyalty Points
-                  </span>
-                </div>
-                <span className="font-mono text-sm font-bold text-brand-purple">
-                  {userPoints} pts
-                </span>
-              </div>
             </div>
           </motion.div>
         )}

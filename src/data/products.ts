@@ -2,61 +2,61 @@ import { Product } from '../app/types';
 
 export const PRODUCTS: Product[] = [
   {
-    id: 'ds-01',
-    name: 'AeroShift Pro v2',
-    tagline: 'Gasket-Mounted CNC Aluminum Mechanical Keyboard',
-    price: 349,
-    originalPrice: 420,
-    category: 'Keyboards',
+    id: 'ax-01',
+    name: 'Ayurvedic Glow Face Elixir',
+    tagline: 'Pure Saffron & Sandalwood Radiance Serum',
+    price: 49,
+    originalPrice: 65,
+    category: 'Skincare',
     rating: 4.9,
-    reviewCount: 124,
+    reviewCount: 142,
     images: [
-      'https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'Designed exclusively for developers and typing connoisseurs. The AeroShift Pro features a fully custom gasket mount system, sandblasted brass weight, high-density plate foam, and hot-swappable sockets enclosed in a monolithic, CNC-machined aerospace-grade aluminum chassis.',
+    description: 'An ancient royal formulation designed to restore natural skin lustre. Infused with pure Kashmiri saffron, authentic sandalwood extract, and nutrient-dense cold-pressed organic oils to deeply nourish, brighten blemishes, and balance your skin doshas.',
     features: [
-      '65% Exploded Layout with custom rotary knob',
-      'South-facing RGB LEDs with premium polycarbonate diffusers',
-      'Screw-in stabilizers pre-lubed with Krytox 205g0',
-      'Solderless hot-swappable 5-pin PCB support',
-      'Supports VIA/QMK open-source firmware out-of-the-box'
+      '100% natural Ayurvedic formulation with pure Kashmiri Saffron',
+      'Infused with royal Sandalwood and cold-pressed Sesame oil base',
+      'Helps diminish dark spots and uneven skin pigmentation',
+      'Absorbs quickly without leaving a heavy greasy residue',
+      'Free from synthetic fragrances, parabens, and mineral oils'
     ],
     specs: [
-      { name: 'Case Material', value: 'CNC 6063 Aluminum' },
-      { name: 'Mounting Style', value: 'Double Gasket Mount' },
-      { name: 'Plate', value: 'Flex-cut FR4 / Polycarbonate' },
-      { name: 'Connectivity', value: 'USB-C / 2.4Ghz Wireless / Bluetooth 5.1' },
-      { name: 'Battery', value: '4000mAh Lithium Polymer' },
-      { name: 'Weight', value: '1.85 kg (Assembled)' }
+      { name: 'Volume', value: '30ml / 1.01 fl oz' },
+      { name: 'Skin Type', value: 'All Dosha Types (Vata, Pitta, Kapha)' },
+      { name: 'Main Herbs', value: 'Kashmiri Saffron, Sandalwood, Manjistha' },
+      { name: 'Base Oil', value: 'Sesame & Almond Cold-Pressed Oil' },
+      { name: 'Shelf Life', value: '24 Months' },
+      { name: 'Origin', value: 'Handcrafted in Small Batches' }
     ],
     options: [
       {
-        name: 'Case Color',
-        choices: ['Obsidian Black', 'Aurora Silver', 'Nebula Purple']
+        name: 'Bottle Size',
+        choices: ['Standard (30ml)', 'Value Pack (50ml)']
       },
       {
-        name: 'Switch Profile',
-        choices: ['Linear Slate (Silent)', 'Tactile Copper (Thocky)', 'Clicky Jade (Audible)']
+        name: 'Formula Type',
+        choices: ['Classic Saffron', 'Lotus & Rose Infusion']
       }
     ],
     reviews: [
       {
         id: 'r-01',
-        author: 'Marcus Vance',
+        author: 'Ananya Sharma',
         rating: 5,
         date: '2026-05-12',
-        comment: 'This is the absolute peak of my mechanical keyboard journey. The thock sound signature out of the box is unreal. The layout is perfect for coding, and there is zero flex on the CNC shell. Worth every single penny.',
-        avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop'
+        comment: 'This facial oil has completely transformed my dry skin. The authentic saffron scent is divine, and it gives me a natural glowing look every morning. Absolute holy grail product!',
+        avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop'
       },
       {
         id: 'r-02',
-        author: 'Elena Rostova',
+        author: 'Priya Patel',
         rating: 5,
         date: '2026-06-02',
-        comment: 'The tactile coppers feel incredible! Transitioning from a stock gaming keyboard to this feels like moving from a tricycle to a spacecraft. Highly recommended for devs.',
-        avatarUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop'
+        comment: 'Pure ayurvedic perfection. It cleared up my uneven texture within two weeks of nightly application. Highly recommend to anyone seeking natural skincare.',
+        avatarUrl: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: true,
@@ -64,139 +64,135 @@ export const PRODUCTS: Product[] = [
     stockStatus: 'In Stock'
   },
   {
-    id: 'ds-02',
-    name: 'SoundStage Studio Studio-X',
-    tagline: 'Hi-Fi Open-Back Developer Headphones',
-    price: 599,
-    category: 'Audio',
+    id: 'ax-02',
+    name: 'Herbal Neem & Tulsi Face Cleanser',
+    tagline: 'Deep Purifying Ayurvedic Herbal Wash',
+    price: 28,
+    category: 'Cleansers',
     rating: 4.8,
-    reviewCount: 92,
+    reviewCount: 98,
     images: [
-      'https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'Immerse yourself into deep focus. The SoundStage Studio-X headphones utilize state-of-the-art planar magnetic drivers to provide an expansive, natural soundstage, incredible spatial imaging, and minimal distortion, allowing you to code in isolated pure audio bliss.',
+    description: 'A gentle yet deep-cleansing herbal face wash powered by fresh Neem leaves and holy Tulsi. Effectively clears impurities, excess oil, and acne-causing bacteria while preserving your skin natural moisture barrier.',
     features: [
-      '90mm Custom Planar Magnetic Drivers',
-      'Open-back design for natural acoustic dispersion',
-      'Premium memory foam ear cups wrapped in breathable lambskin',
-      'Carbon fiber lightweight headband arc',
-      'Detachable silver-plated OCC copper cable'
+      'Formulated with organic Neem and holy Basil (Tulsi) extracts',
+      'Natural antibacterial properties help prevent breakouts',
+      'Enriched with soothing Aloe Vera juice and honey',
+      'Maintains natural pH balance without stripping moisture',
+      'Suitable for daily use on acne-prone and sensitive skin'
     ],
     specs: [
-      { name: 'Frequency Response', value: '5Hz - 54,000Hz' },
-      { name: 'Impedance', value: '32 Ohms' },
-      { name: 'Sensitivity', value: '101 dB/mW' },
-      { name: 'THD', value: '< 0.05% @ 1kHz' },
-      { name: 'Weight', value: '320g' }
+      { name: 'Volume', value: '150ml / 5.07 fl oz' },
+      { name: 'Skin Type', value: 'Oily & Combination Skin' },
+      { name: 'Key Ingredients', value: 'Neem, Tulsi, Aloe Vera, Tea Tree' },
+      { name: 'Texture', value: 'Gentle Gel Cleanser' }
     ],
     options: [
       {
-        name: 'Ear Cushion',
-        choices: ['Genuine Leather', 'Premium Velour']
+        name: 'Packaging',
+        choices: ['Pump Bottle', 'Travel Tube']
       }
     ],
     reviews: [
       {
         id: 'r-03',
-        author: 'David Chen',
+        author: 'Kavita Menon',
         rating: 5,
         date: '2026-04-18',
-        comment: 'Planar magnetics are a game-changer. I wear these for 8 hours a day during coding sessions. Extremely comfortable, zero listening fatigue, and the bass response is super clean.',
-        avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop'
+        comment: 'My skin feels so refreshed and clean after every wash. The neem and tulsi combination works wonders on occasional breakouts without causing any dryness.',
+        avatarUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: true,
-    stockStatus: 'Low Stock'
+    stockStatus: 'In Stock'
   },
   {
-    id: 'ds-03',
-    name: 'Horizon Desk Shelf System',
-    tagline: 'Premium Walnut & Aluminum Workspace Hub',
-    price: 189,
-    originalPrice: 219,
-    category: 'Workspace',
-    rating: 4.7,
-    reviewCount: 156,
+    id: 'ax-03',
+    name: 'Bhringraj & Amla Hair Growth Oil',
+    tagline: 'Traditional Ayurvedic Scalp & Root Nourishment',
+    price: 36,
+    originalPrice: 42,
+    category: 'Hair Care',
+    rating: 4.9,
+    reviewCount: 175,
     images: [
-      'https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'Elevate your screens and restore desk space. Expertly crafted from solid American walnut and supported by an anodized aluminum structure, the Horizon system organizes your tools, aligns monitors with eye level, and hosts a glass-magnetic module shelf.',
+    description: 'Known as the King of Herbs for hair. This slow-cooked traditional Tailam combines Bhringraj, Amla, Brahmi, and virgin coconut oil to strengthen hair follicles, prevent premature greying, and stimulate healthy hair growth.',
     features: [
-      'CNC machined solid American Walnut timber',
-      'Scratch-resistant anodized aluminum framing',
-      'Integrated cable routing corridors',
-      'Modular slide-under desk organizers included',
-      'Slightly curved design to complement ultra-wide monitors'
+      'Slow-cooked using ancient Ayurvedic Tail Pak Vidhi method',
+      'Infused with fresh Bhringraj, Amla, and Hibiscus flowers',
+      'Nourishes the scalp and deep conditions dry strands',
+      'Promotes thick, lustrous, and manageable hair',
+      'Free of mineral oils, silicones, and artificial colors'
     ],
     specs: [
-      { name: 'Width', value: '115 cm' },
-      { name: 'Height', value: '11 cm' },
-      { name: 'Depth', value: '23 cm' },
-      { name: 'Max Weight Capacity', value: '45 kg' },
-      { name: 'Wood Finish', value: 'Natural Linseed Oil & Beeswax' }
+      { name: 'Volume', value: '200ml / 6.76 fl oz' },
+      { name: 'Hair Type', value: 'All Hair Types & Thinning Hair' },
+      { name: 'Primary Herbs', value: 'Bhringraj, Amla, Brahmi, Jatamansi' },
+      { name: 'Base Oil', value: 'Pure Coconut & Sesame Oil' }
     ],
     options: [
       {
-        name: 'Timber Selection',
-        choices: ['Natural American Walnut', 'Midnight Dark Oak', 'Nordic White Ash']
+        name: 'Bottle Size',
+        choices: ['Standard (200ml)', 'Family Size (400ml)']
       }
     ],
     reviews: [
       {
         id: 'r-04',
-        author: 'Sarah Jenkins',
+        author: 'Meera Nair',
         rating: 5,
         date: '2026-06-21',
-        comment: 'Beautiful wood grain, feels extremely sturdy. It fits my dual 27-inch setup perfectly and gave me so much space back. Absolute clean minimalist look.',
-        avatarUrl: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&auto=format&fit=crop'
+        comment: 'This oil is pure magic. My hairfall has reduced drastically, and my scalp feels so healthy. The traditional herbal aroma is very calming during a weekend champi.',
+        avatarUrl: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: false,
     stockStatus: 'In Stock'
   },
   {
-    id: 'ds-04',
-    name: 'Lumina Prism LED Bar',
-    tagline: 'Interactive Screen Lightbar with Ambient Backlight',
-    price: 129,
-    category: 'Lighting',
-    rating: 4.9,
-    reviewCount: 204,
+    id: 'ax-04',
+    name: 'Rose & Jasmine Body Ubtan',
+    tagline: 'Exfoliating Herbal Body Scrub & Polish',
+    price: 32,
+    category: 'Body Care',
+    rating: 4.7,
+    reviewCount: 112,
     images: [
-      'https://images.unsplash.com/photo-1563089145-599997674d42?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1512290900722-9a70f8427d2c?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'Reduce eye strain during late-night build sessions. The Lumina Prism monitor light bar projects light forward at a precise angle to eliminate glare on your screen, while the rear addressable RGB bar projects stunning ambient visualizer waves against your office wall.',
+    description: 'An aromatic traditional body scrub crafted from ground chickpea flour, wild turmeric, crushed rose petals, and pure jasmine oil. Buffs away dead skin cells to reveal soft, radiant, and delicately perfumed skin.',
     features: [
-      'Asymmetric optical design prevents screen reflection',
-      'Rear dynamic RGB ambient light syncing with music/screen data',
-      'Wireless control puck with aluminum physical scroll wheel',
-      'Color temperature tunable from 2700K to 6500K',
-      'Stepless dimming and preset memory profiles'
+      'Traditional Ubtan recipe with organic chickpea and turmeric',
+      'Infused with real Damascus rose petals and Jasmine essential oil',
+      'Gentle natural physical exfoliation for glowing skin',
+      'Improves skin texture and enhances natural radiance',
+      'Completely chemical-free and biodegradable powder formula'
     ],
     specs: [
-      { name: 'Light Source', value: 'Dual-Color High Rendering Index (CRI >95) LEDs' },
-      { name: 'Luminous Flux', value: '480 lm' },
-      { name: 'Power Input', value: 'USB-C (5V, 2A)' },
-      { name: 'Control Protocol', value: '2.4GHz RF Smart Puck' },
-      { name: 'Clamp Compatibility', value: 'Curved and flat monitors up to 5cm thick' }
+      { name: 'Net Weight', value: '250g / 8.8 oz' },
+      { name: 'Skin Type', value: 'Normal to Dry Skin' },
+      { name: 'Key Ingredients', value: 'Wild Turmeric, Chickpea Flour, Rose, Jasmine' }
     ],
     options: [
       {
-        name: 'Body Color',
-        choices: ['Space Gray', 'Stealth Matte Black']
+        name: 'Aroma Variant',
+        choices: ['Rose & Jasmine', 'Sandalwood & Vetiver']
       }
     ],
     reviews: [
       {
         id: 'r-05',
-        author: 'Aiden Vance',
+        author: 'Rohan Verma',
         rating: 5,
         date: '2026-05-30',
-        comment: 'The wireless controller puck is brilliant. Swiping it to change ambient brightness or double clicking to toggle the backlighting is super satisfying. Late night coding is a pleasure now.',
-        avatarUrl: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=100&auto=format&fit=crop'
+        comment: 'Leaves the skin feeling incredibly smooth and smelling like a fresh garden. Excellent natural alternative to plastic bead scrubs.',
+        avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: true,
@@ -204,47 +200,45 @@ export const PRODUCTS: Product[] = [
     stockStatus: 'In Stock'
   },
   {
-    id: 'ds-05',
-    name: 'Orbit Glide Carbon Mouse',
-    tagline: 'Ultra-Lightweight Carbon Fiber Ergonomic Mouse',
-    price: 179,
-    originalPrice: 199,
-    category: 'Accessories',
-    rating: 4.8,
-    reviewCount: 78,
+    id: 'ax-05',
+    name: 'Kumkumadi Miraculous Night Cream',
+    tagline: 'Deep Hydrating Anti-Aging Herbal Moisturizer',
+    price: 54,
+    originalPrice: 68,
+    category: 'Skincare',
+    rating: 4.9,
+    reviewCount: 84,
     images: [
-      'https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1625842268584-8f3290416977?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'A masterpiece of precision engineering. Formed with an authentic carbon fiber outer shell, the Orbit Glide weighs a mere 42 grams while maintaining high structural rigidity. Backed by an industry-leading 32K optical sensor for flawless tracking.',
+    description: 'A luxurious overnight recovery cream infused with authentic Kumkumadi Tailam. Works while you sleep to repair skin cells, smooth fine lines, and impart a youthful, glowing complexion by morning.',
     features: [
-      'High-grade hand-woven 3K Carbon Fiber composite chassis',
-      'PixArt PAW3395 sensor (Up to 32,000 DPI, 650 IPS)',
-      'Sub-0.2ms optical switches rated for 90M clicks',
-      'True 4000Hz polling rate wireless receiver included',
-      'Premium PTFE curved skate feet'
+      'Packed with authentic Kumkumadi oil concentrate',
+      'Deeply hydrates and restores skin elasticity overnight',
+      'Reduces appearance of dark spots and fine lines',
+      'Rich buttery texture that melts smoothly into skin',
+      'Dermatologically tested and certified organic'
     ],
     specs: [
-      { name: 'Weight', value: '42 grams (±2g)' },
-      { name: 'Polling Rate', value: '125Hz - 4000Hz' },
-      { name: 'Sensor Model', value: 'PixArt PAW3395' },
-      { name: 'Battery Life', value: 'Up to 110 hrs (1000Hz mode)' },
-      { name: 'Charging Port', value: 'USB-C Fast Charge (15 mins = 40 hours)' }
+      { name: 'Volume', value: '50g / 1.76 oz' },
+      { name: 'Skin Type', value: 'Dry & Combination Skin' },
+      { name: 'Application', value: 'Nighttime use before sleep' }
     ],
     options: [
       {
-        name: 'Finish Type',
-        choices: ['Matte Stealth Carbon', 'Glossy Liquid Carbon']
+        name: 'Jar Size',
+        choices: ['Standard Jar (50g)', 'Value Jar (100g)']
       }
     ],
     reviews: [
       {
         id: 'r-06',
-        author: 'Sophia Kim',
-        rating: 4,
+        author: 'Neha Sharma',
+        rating: 5,
         date: '2026-07-01',
-        comment: 'It is so light it feels like moving air. The carbon weave is perfect and prevents sweaty palms. One star off because the software configuration interface is a bit basic, but the mouse itself is flawless.',
-        avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop'
+        comment: 'Wake up with baby-soft glowing skin every single day. Worth every penny!',
+        avatarUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: false,
@@ -252,144 +246,129 @@ export const PRODUCTS: Product[] = [
     stockStatus: 'In Stock'
   },
   {
-    id: 'ds-06',
-    name: 'Apex Throne Ergonomic Chair',
-    tagline: 'Customizable Posture Support Task Chair',
-    price: 899,
-    originalPrice: 1050,
-    category: 'Workspace',
-    rating: 5.0,
-    reviewCount: 46,
+    id: 'ax-06',
+    name: 'Sandalwood & Vetiver Lip Balm',
+    tagline: 'Intensive Nourishing Organic Lip Treatment',
+    price: 16,
+    originalPrice: 20,
+    category: 'Lip Care',
+    rating: 4.8,
+    reviewCount: 210,
     images: [
-      'https://images.unsplash.com/photo-1505797149-43b0069ec26b?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'Engineered for developers spending infinite hours compiling and designing. The Apex Throne features reactive thoracic support, auto-adjusting posture lock, multi-dimensional armrests, and an breathable aerospace elastomer grid mesh.',
+    description: 'Heal and soften chapped lips with pure organic beeswax, cold-pressed almond butter, and soothing sandalwood essential oil. Provides long-lasting hydration and restores natural lip tone.',
     features: [
-      'Hyper-elastomer grid weave that matches spinal curvatures',
-      'Fully customizable 4D armrests with soft polyurethane caps',
-      'Dynamic lumbar sensor with infinite custom pressure locks',
-      'Polished heavy-duty steel structure with structural nylon casings',
-      'Oversized silent polyurethane rollerblade wheels'
+      'Made with 100% natural beeswax and plant butter',
+      'Infused with calming Sandalwood and cooling Vetiver',
+      'Heals cracked and dry lips instantly',
+      'Provides a subtle natural sheen without stickiness'
     ],
     specs: [
-      { name: 'Frame Material', value: 'Polished Cast Aluminum & Alloy Steel' },
-      { name: 'Mesh Material', value: 'Premium German Krall+Roth Elastomer Grid' },
-      { name: 'Max Load Weight', value: '160 kg' },
-      { name: 'Tilt Mechanism', value: 'Synchronous-tilt locking system (90° to 135°)' },
-      { name: 'Gas Lift', value: 'Class 4 Heavy Duty Cylinder' }
+      { name: 'Net Weight', value: '10g / 0.35 oz' },
+      { name: 'Key Ingredients', value: 'Beeswax, Almond Oil, Sandalwood, Shea Butter' }
     ],
     options: [
       {
-        name: 'Accent Framing',
-        choices: ['Chassis Chrome', 'Stealth Core Black', 'Arctic White Matte']
+        name: 'Flavor',
+        choices: ['Sandalwood & Vetiver', 'Rose & Honey']
       }
     ],
     reviews: [
       {
         id: 'r-07',
-        author: 'Robert Sterling',
+        author: 'Simran Kaur',
         rating: 5,
         date: '2026-03-11',
-        comment: 'My chronic back pain literally evaporated after 2 weeks on this chair. The mesh is supportive without being hard. Highly adjustable and builds massive confidence.',
-        avatarUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=100&auto=format&fit=crop'
+        comment: 'The best organic lip balm I have ever used. Keeps my lips moisturized for hours.',
+        avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: true,
-    stockStatus: 'Low Stock'
+    stockStatus: 'In Stock'
   },
   {
-    id: 'ds-07',
-    name: 'Prism Wave Ambient Bar',
-    tagline: 'RGB Ambient Desk Light Column',
-    price: 89,
-    category: 'Lighting',
-    rating: 4.6,
-    reviewCount: 110,
+    id: 'ax-07',
+    name: 'Aloe & Cucumber Eye Gel',
+    tagline: 'Refreshing Anti-Puffiness Herbal Eye Treatment',
+    price: 34,
+    category: 'Skincare',
+    rating: 4.7,
+    reviewCount: 65,
     images: [
-      'https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1563089145-599997674d42?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'A structural light sculpture that paints your room in liquid colors. Prism Wave columns synchronize with code compiles, Spotify beats, or system loads, projecting vivid light patterns with zero latency.',
+    description: 'Soothe tired eyes and reduce dark circles with pure Himalayan aloe vera juice, fresh cucumber extract, and green tea polyphenols. Lightweight gel formula that instantly cools and revitalizes delicate under-eye skin.',
     features: [
-      'Cast frosted glass pillar with internal high-density LED matrix',
-      'Custom SDK for developer integration (HTTP API / MQTT / WebSockets)',
-      '180 separate addressable micro-LED light pixels',
-      'Heavy weighted solid copper base for ultimate stability',
-      'Dynamic sound capture with active noise cancelling microphones'
+      'Cooling formula with pure Cucumber and Aloe Vera',
+      'Reduces puffiness and under-eye dark circles',
+      'Infused with Green Tea and Almond oil extract',
+      'Non-greasy, fast-absorbing soothing gel'
     ],
     specs: [
-      { name: 'Height', value: '45 cm' },
-      { name: 'Base Diameter', value: '8 cm' },
-      { name: 'Light Output', value: '350 Lumens per pillar' },
-      { name: 'Power Connection', value: 'USB-C 10W' },
-      { name: 'Wireless Spec', value: 'Wi-Fi 2.4Ghz & Bluetooth LE' }
+      { name: 'Volume', value: '25ml / 0.84 fl oz' },
+      { name: 'Skin Type', value: 'All Skin Types' }
     ],
     options: [
       {
-        name: 'Column Base',
-        choices: ['Brushed Raw Copper', 'Satin Obsidian Black']
+        name: 'Size',
+        choices: ['Standard (25ml)']
       }
     ],
     reviews: [
       {
         id: 'r-08',
-        author: 'Kira Nakamoto',
+        author: 'Deepika Roy',
         rating: 5,
         date: '2026-06-15',
-        comment: 'I configured this to flash green when my build succeeds and flash pulsing red when test suites fail. It adds an amazing physical feedback dimension to my dev cycle.',
-        avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop'
+        comment: 'Feels so cooling and refreshing on tired eyes after long screen hours.',
+        avatarUrl: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: false,
     stockStatus: 'In Stock'
   },
   {
-    id: 'ds-08',
-    name: 'Nexus Shield Desk Mat',
-    tagline: 'Premium Liquid-Repellent Cordura Desk Mat',
-    price: 49,
-    originalPrice: 59,
-    category: 'Accessories',
-    rating: 4.8,
-    reviewCount: 340,
+    id: 'ax-08',
+    name: 'Pure Rose Water Facial Toner',
+    tagline: 'Hydrating & Pore-Tightening Ayurvedic Mist',
+    price: 24,
+    originalPrice: 30,
+    category: 'Skincare',
+    rating: 4.9,
+    reviewCount: 188,
     images: [
-      'https://images.unsplash.com/photo-1593642532400-2682810df593?q=80&w=1000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1616440347437-b1c73416efc2?q=80&w=1000&auto=format&fit=crop'
+      'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=1000&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=1000&auto=format&fit=crop'
     ],
-    description: 'Crafted from authentic high-tenacity military-grade Cordura fiber, the Nexus Shield stands up to coffee spills, heat, friction, and wear. It provides a balanced medium-glide surface optimized for optical mouse sensors.',
+    description: 'Distilled from hand-picked Kannauj roses using traditional hydro-distillation. This pure facial toner balances skin pH, tightens pores naturally, and leaves a refreshing floral mist on your face.',
     features: [
-      'Genuine military-spec CORDURA fabric top layer',
-      'Hydrophobic nanotech coating makes liquid bead up immediately',
-      'Dense anti-slip rubber compound under-layer prevents shifting',
-      'Low-profile stitched edges that never fray or scratch your wrists',
-      'Easy wash surface with a quick wipe'
+      '100% pure steam-distilled Kannauj rose water',
+      'Naturally balances skin pH and tightens open pores',
+      'Hydrates and refreshes skin throughout the day',
+      'Contains zero synthetic additives, alcohol, or artificial scents'
     ],
     specs: [
-      { name: 'Dimensions', value: '900mm x 400mm' },
-      { name: 'Thickness', value: '4 mm' },
-      { name: 'Material', value: 'CORDURA Nylon, Natural Tree Rubber' },
-      { name: 'Liquid Protection', value: 'IPX4 Spill Resistant' },
-      { name: 'Friction Class', value: 'Balanced Speed-Control Glide' }
+      { name: 'Volume', value: '200ml / 6.76 fl oz' },
+      { name: 'Skin Type', value: 'All Skin Types' },
+      { name: 'Extraction Method', value: 'Traditional Copper Distillation' }
     ],
     options: [
       {
-        name: 'Size Class',
-        choices: ['Standard XL (90x40cm)', 'Minimalist Medium (45x40cm)']
-      },
-      {
-        name: 'Color Accent',
-        choices: ['Cyberpunk Neon Hex', 'Minimalist Slate Gray', 'Dev Monochromatic']
+        name: 'Bottle Size',
+        choices: ['Spray Bottle (200ml)', 'Travel Mist (100ml)']
       }
     ],
     reviews: [
       {
         id: 'r-09',
-        author: 'Alex Mercer',
+        author: 'Sunita Rao',
         rating: 5,
         date: '2026-07-10',
-        comment: 'Accidentally dumped a full cup of espresso on it during a production emergency. It literally pooled on top, wiped clean in 5 seconds. The mouse glide is incredibly consistent. Absolute gold.',
-        avatarUrl: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=100&auto=format&fit=crop'
+        comment: 'Authentic rose fragrance and incredibly refreshing. Use it every morning and night.',
+        avatarUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=100&auto=format&fit=crop'
       }
     ],
     isFeatured: false,
@@ -398,69 +377,69 @@ export const PRODUCTS: Product[] = [
 ];
 
 export const INITIAL_PROFILE = {
-  name: 'Devon Carter',
-  email: 'devon.carter@devshop.io',
-  avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200&auto=format&fit=crop',
-  tier: 'Platinum' as const,
+  name: 'Ananya Sharma',
+  email: 'ananya.sharma@aurex.com',
+  avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop',
+  tier: 'Gold Lotus' as const,
   points: 12450,
   joinedDate: 'October 2024',
   phone: '+1 (555) 739-1092',
-  address: '42 Orchid Lane, Silicon Valley, CA 94025'
+  address: '42 Herbal Lane, Wellness Grove, CA 94025'
 };
 
 export const INITIAL_ORDERS = [
   {
-    id: 'DS-9824',
+    id: 'AX-9824',
     date: 'July 18, 2026',
     status: 'Shipped' as const,
     items: [
       {
-        productName: 'AeroShift Pro v2',
-        price: 349,
-        quantity: 1,
-        image: 'https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=300&auto=format&fit=crop'
-      },
-      {
-        productName: 'Nexus Shield Desk Mat',
+        productName: 'Ayurvedic Glow Face Elixir',
         price: 49,
         quantity: 1,
-        image: 'https://images.unsplash.com/photo-1593642532400-2682810df593?q=80&w=300&auto=format&fit=crop'
+        image: 'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=300&auto=format&fit=crop'
+      },
+      {
+        productName: 'Pure Rose Water Facial Toner',
+        price: 24,
+        quantity: 1,
+        image: 'https://images.unsplash.com/photo-1608248597359-f58c9284249d?q=80&w=300&auto=format&fit=crop'
       }
     ],
-    totalAmount: 398,
+    totalAmount: 73,
     trackingNumber: 'TRK-882710293-US',
     estimatedDelivery: 'July 23, 2026',
-    shippingAddress: '42 Orchid Lane, Silicon Valley, CA 94025',
+    shippingAddress: '42 Herbal Lane, Wellness Grove, CA 94025',
     timeline: [
       { status: 'Order Confirmed', description: 'Your order was placed successfully and secure payment has been verified.', time: 'July 18, 10:30 AM', completed: true },
-      { status: 'Assembling & Inspection', description: 'Product QA division completed individual item verification and hand-tested the mechanical switches.', time: 'July 19, 2:15 PM', completed: true },
-      { status: 'Shipped', description: 'Package handed over to DHL Express priority transport facility.', time: 'July 20, 8:40 AM', completed: true },
+      { status: 'Herbal Formulation & Packing', description: 'Ayurvedic quality assurance division completed botanical verification and secure packaging.', time: 'July 19, 2:15 PM', completed: true },
+      { status: 'Shipped', description: 'Package handed over to priority transport facility.', time: 'July 20, 8:40 AM', completed: true },
       { status: 'Out for Delivery', description: 'Consignment routing to regional distribution warehouse near destination.', time: 'In Progress', completed: false },
       { status: 'Delivered', description: 'Secure handover at recipient residence.', time: 'Expected Thursday', completed: false }
     ]
   },
   {
-    id: 'DS-9102',
+    id: 'AX-9102',
     date: 'April 14, 2026',
     status: 'Delivered' as const,
     items: [
       {
-        productName: 'Lumina Prism LED Bar',
-        price: 129,
+        productName: 'Bhringraj & Amla Hair Growth Oil',
+        price: 36,
         quantity: 1,
-        image: 'https://images.unsplash.com/photo-1563089145-599997674d42?q=80&w=300&auto=format&fit=crop'
+        image: 'https://images.unsplash.com/photo-1526947425960-945c6e72858f?q=80&w=300&auto=format&fit=crop'
       }
     ],
-    totalAmount: 129,
+    totalAmount: 36,
     trackingNumber: 'TRK-293810245-US',
     estimatedDelivery: 'April 17, 2026',
-    shippingAddress: '42 Orchid Lane, Silicon Valley, CA 94025',
+    shippingAddress: '42 Herbal Lane, Wellness Grove, CA 94025',
     timeline: [
       { status: 'Order Confirmed', description: 'Order payment verified.', time: 'April 14, 4:00 PM', completed: true },
-      { status: 'Assembling & Inspection', description: 'QA division completed inspection.', time: 'April 15, 9:00 AM', completed: true },
-      { status: 'Shipped', description: 'Package dispatched via FedEx.', time: 'April 15, 3:20 PM', completed: true },
+      { status: 'Herbal Formulation & Packing', description: 'Quality inspection completed.', time: 'April 15, 9:00 AM', completed: true },
+      { status: 'Shipped', description: 'Package dispatched.', time: 'April 15, 3:20 PM', completed: true },
       { status: 'Out for Delivery', description: 'Out for local delivery.', time: 'April 17, 8:15 AM', completed: true },
-      { status: 'Delivered', description: 'Package signed and delivered at front desk.', time: 'April 17, 12:45 PM', completed: true }
+      { status: 'Delivered', description: 'Package delivered at front desk.', time: 'April 17, 12:45 PM', completed: true }
     ]
   }
 ];

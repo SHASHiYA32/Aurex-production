@@ -53,9 +53,9 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
       {/* Intro Greetings card */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
-          <h1 className="font-display text-3xl font-extrabold text-white">Sovereign Terminal</h1>
+          <h1 className="font-display text-3xl font-extrabold text-white">Aurex Sanctuary</h1>
           <p className="text-sm text-gray-400 font-sans">
-            Oversee order histories, loyalty reward metrics, and custom delivery settings.
+            Manage your herbal purchase logs, holistic wellness tiers, and shipping preferences.
           </p>
         </div>
         
@@ -67,7 +67,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
             className="rounded-xl bg-emerald-500/10 border border-emerald-500/20 px-4 py-2.5 text-xs text-emerald-400 font-medium flex items-center space-x-1.5"
           >
             <Check className="h-3.5 w-3.5" />
-            <span>Profile record synchronized.</span>
+            <span>Ayurvedic profile updated successfully.</span>
           </motion.div>
         )}
       </div>
@@ -98,7 +98,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
               {/* Membership badge */}
               <div className="inline-flex items-center space-x-1.5 rounded-full bg-gradient-to-r from-brand-purple/10 to-brand-cyan/10 border border-brand-purple/20 px-3.5 py-1 text-xs font-semibold text-brand-purple">
                 <Award className="h-3.5 w-3.5 text-brand-cyan" />
-                <span className="font-mono uppercase tracking-wider text-[10px]">{profile.tier} Sovereign</span>
+                <span className="font-mono uppercase tracking-wider text-[10px]">{profile.tier} Member</span>
               </div>
 
               {onLogout && (
@@ -107,7 +107,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
                     onClick={onLogout}
                     className="inline-flex items-center space-x-1.5 rounded-xl bg-rose-500/10 border border-rose-500/20 px-3.5 py-1.5 text-[10px] font-mono text-rose-400 hover:bg-rose-500/20 transition cursor-pointer uppercase tracking-widest"
                   >
-                    <span>De-authorize Node</span>
+                    <span>Sign Out Session</span>
                   </button>
                 </div>
               )}
@@ -118,14 +118,14 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
           {/* Loyalty Rewards Card */}
           <div className="rounded-3xl glass-panel p-6 border border-white/10 space-y-4">
             <div className="flex items-center justify-between text-xs font-mono">
-              <span className="text-gray-400">LOYALTY REWARDS LEDGER</span>
+              <span className="text-gray-400">HERBAL REWARDS POINTS</span>
               <span className="text-brand-purple font-bold">{profile.points} pts</span>
             </div>
 
             <div className="space-y-1">
               <div className="flex justify-between items-baseline">
                 <span className="text-xs text-white font-semibold">Active Tier: {profile.tier}</span>
-                <span className="text-[10px] font-mono text-gray-500">Goal: Elite Black (15k pts)</span>
+                <span className="text-[10px] font-mono text-gray-500">Goal: Gold Elite (15k pts)</span>
               </div>
               
               <div className="h-2 w-full bg-white/5 rounded-full overflow-hidden border border-white/5">
@@ -138,25 +138,25 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
             </div>
 
             <p className="text-[11px] text-gray-500 leading-normal">
-              Earn 10 rewards points for every dollar authorized. Points qualify you for complimentary bespoke desk accessories, hand-lubed switch kits, and express priority carrier upgrades.
+              Earn 10 herbal points for every dollar spent. Points qualify you for complimentary botanical samples, organic face masks, and express shipping upgrades.
             </p>
           </div>
 
           {/* Custom Dev Stats (Theme appropriate details) */}
           <div className="rounded-3xl bg-white/5 border border-white/5 p-6 space-y-4">
-            <h3 className="text-xs font-mono text-gray-400 uppercase tracking-wider">Dev Metrics Powered</h3>
+            <h3 className="text-xs font-mono text-gray-400 uppercase tracking-wider">Aurex Wellness Metrics</h3>
             <div className="grid grid-cols-2 gap-4">
               <div className="p-3 rounded-2xl bg-black/40 border border-white/5">
-                <span className="text-lg font-mono font-bold text-white block">2.4k+</span>
-                <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-mono">CODE COMPILES</span>
+                <span className="text-lg font-mono font-bold text-white block">100%</span>
+                <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-mono">NATURAL HERBS</span>
               </div>
               <div className="p-3 rounded-2xl bg-black/40 border border-white/5">
-                <span className="text-lg font-mono font-bold text-brand-purple block">4.8M</span>
-                <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-mono">KEYSTROKES</span>
+                <span className="text-lg font-mono font-bold text-brand-purple block">5.0★</span>
+                <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-mono">PURITY RATING</span>
               </div>
               <div className="p-3 rounded-2xl bg-black/40 border border-white/5 col-span-2">
-                <span className="text-sm font-semibold text-brand-cyan block">AeroShift Linear Slate</span>
-                <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-mono">ACTIVE KEYSWITCH ACOUSTIC</span>
+                <span className="text-sm font-semibold text-brand-cyan block">Ayurvedic Glow Formula</span>
+                <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-mono">FEATURED BEAUTY EXTRACT</span>
               </div>
             </div>
           </div>
@@ -171,21 +171,21 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
             <div className="flex items-center justify-between border-b border-white/5 pb-4">
               <div className="flex items-center space-x-2">
                 <Cpu className="h-5 w-5 text-brand-cyan" />
-                <h3 className="font-display text-base font-bold text-white">Sovereign Profile Credentials</h3>
+                <h3 className="font-display text-base font-bold text-white">Account Information</h3>
               </div>
               <button
                 onClick={() => setIsEditing(!isEditing)}
                 className="text-xs font-mono font-semibold text-brand-purple hover:text-brand-cyan transition flex items-center space-x-1"
               >
                 <Edit2 className="h-3.5 w-3.5" />
-                <span>{isEditing ? 'Cancel Edit' : 'Edit Credentials'}</span>
+                <span>{isEditing ? 'Cancel Edit' : 'Edit Information'}</span>
               </button>
             </div>
 
             <form onSubmit={handleProfileSave} className="space-y-4">
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="space-y-1.5">
-                  <label className="text-xs text-gray-400 font-mono">RECIPIENT NAME</label>
+                  <label className="text-xs text-gray-400 font-mono">FULL NAME</label>
                   <input
                     type="text"
                     required
@@ -197,7 +197,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="text-xs text-gray-400 font-mono">SOVEREIGN EMAIL</label>
+                  <label className="text-xs text-gray-400 font-mono">EMAIL ADDRESS</label>
                   <input
                     type="email"
                     required
@@ -211,7 +211,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="space-y-1.5">
-                  <label className="text-xs text-gray-400 font-mono">COMMUNICATION DIRECTPHONE</label>
+                  <label className="text-xs text-gray-400 font-mono">PHONE NUMBER</label>
                   <input
                     type="text"
                     required
@@ -223,7 +223,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="text-xs text-gray-400 font-mono">LEDGER SHIPPING RESIDENCE</label>
+                  <label className="text-xs text-gray-400 font-mono">SHIPPING ADDRESS</label>
                   <input
                     type="text"
                     required
@@ -242,7 +242,7 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
                   type="submit"
                   className="w-full rounded-xl bg-brand-purple py-3 text-sm font-semibold text-white shadow-lg shadow-brand-purple/10 hover:bg-brand-purple/90 transition-all text-center"
                 >
-                  Synchronize Profile ledgers
+                  Save Profile Changes
                 </motion.button>
               )}
             </form>
@@ -252,12 +252,12 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
           <div className="rounded-3xl glass-panel p-6 border border-white/10 space-y-4">
             <div className="flex items-center space-x-2 mb-2">
               <History className="h-5 w-5 text-brand-purple" />
-              <h3 className="font-display text-base font-bold text-white">Purchase Escrow Registries</h3>
+              <h3 className="font-display text-base font-bold text-white">Purchase History</h3>
             </div>
 
             {orders.length === 0 ? (
               <div className="py-8 text-center text-gray-500 text-sm">
-                No purchases registered. Enter checkout to record an active escrow ledger.
+                No orders found. Explore our herbal shop to place your first order.
               </div>
             ) : (
               <div className="space-y-3">
@@ -319,11 +319,11 @@ export default function ProfileDashboard({ profile, orders, onUpdateProfile, onL
                               {/* Details Summary Grid */}
                               <div className="grid gap-4 grid-cols-2 pt-3 border-t border-white/5 text-xs">
                                 <div className="space-y-1">
-                                  <span className="text-gray-500 font-mono block">WAYBILL NUM</span>
+                                  <span className="text-gray-500 font-mono block">TRACKING NUMBER</span>
                                   <span className="font-mono text-white select-all block truncate max-w-[200px]">{order.trackingNumber}</span>
                                 </div>
                                 <div className="space-y-1">
-                                  <span className="text-gray-500 font-mono block">CARRIER HANDOVER ADDRESS</span>
+                                  <span className="text-gray-500 font-mono block">DELIVERY ADDRESS</span>
                                   <span className="text-gray-300 block truncate max-w-[200px]">{order.shippingAddress}</span>
                                 </div>
                               </div>

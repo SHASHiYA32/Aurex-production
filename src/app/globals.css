@@ -9,9 +9,9 @@
   --font-display: "Space Grotesk", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   
-  --color-brand-purple: #6366f1; /* Indigo-500 */
-  --color-brand-cyan: #a855f7; /* Purple-500 */
-  --color-brand-pink: #3b82f6; /* Blue-500 */
+  --color-brand-purple: #FF70BF; /* Indigo-500 */
+  --color-brand-cyan: #FF62BB; /* Purple-500 */
+  --color-brand-pink: #B331F1; /* Blue-500 */
 }
 
 @layer utilities {
